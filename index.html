@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>THE SALINGER HOTEL</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <!-- BODY SECTION -->
+  <body onload="showHome()">
+    <nav class="navbar">
+      <div class="logo">
+        <img src="logo10.png" alt="Hotel logo" title="Salinger Hotel logo" />
+        <span>THE SALINGER HOTEL</span>
+      </div>
+
+      <!-- NAVBAR SECTION -->
+      <ul class="nav-links">
+        <li><a href="#" onclick="showHome()">Home</a></li>
+        <li><a href="#" onclick="showRooms()">Rooms</a></li>
+        <li><a href="#" onclick="showAmenities()">Amenities</a></li>
+        <li><a href="#" onclick="showContact()">Contact</a></li>
+        <li><a href="#" class="login-btn" onclick="openLogin()">Login</a></li>
+        <li>
+          <a href="#" class="login-btn" onclick="openBooking()">Book Now</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section class="content-section home" id="homeContent">
+      <div class="home-container">
+        <!-- TEXT CONTENT -->
+        <div class="home-text">
+          <h1>Welcome to The Salinger Hotel</h1>
+          <p>
+            Experience luxury, comfort, and elegance at The Salinger Hotel.
+            Enjoy beautifully designed rooms, modern facilities, and exceptional
+            service.
+          </p>
+          <button onclick="openBooking()">Book a Room</button>
+        </div>
+        <!-- IMAGE CONTENT -->
+        <div class="home-image">
+          <img src="hotel1.jpg" alt="Hotel Image" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ROOMS SECTION -->
+    <section class="content-section" id="roomsContent">
+      <!-- SUITE ROOM -->
+      <div class="room-container">
+        <div class="room-image">
+          <img src="suite.jpg" alt="Suite Room" />
+        </div>
+
+        <div class="room-text">
+          <h2>Suite Room</h2>
+          <p>
+            Experience luxury and elegance in our spacious Suite Room, designed
+            for guests who seek comfort and privacy. The room features a
+            separate living area, modern interiors, and a relaxing ambiance,
+            making it ideal for couples and business travelers.
+          </p>
+          <br />
+          <p>Occupancy: 2 - 3 Guests</p>
+          <p>Bed Type: King Bed with Sofa Seating</p>
+          <br />
+          <p>
+            Amenities: AC ❄ | Free WiFi 📶 | Smart TV 📺 | Attached Bathroom 🚿
+            | Work Desk | Room Service 🛎 Price: ₹4999 per night
+          </p>
+        </div>
+      </div>
+
+      <!-- KING ROOM -->
+      <div class="room-container reverse">
+        <div class="room-image">
+          <img src="king.jpg" alt="King Room" />
+        </div>
+
+        <div class="room-text">
+          <h2>King Room</h2>
+          <p>
+            Enjoy a comfortable and peaceful stay in our King Room, perfect for
+            solo travelers and couples. Designed with simplicity and modern
+            comfort, this room offers a cozy environment for relaxation.
+          </p>
+          <br />
+          <p>Occupancy: 1 - 2 Guests</p>
+          <p>Bed Type: King Size Bed</p>
+          <br />
+          <p>
+            Amenities: AC ❄ | Free WiFi 📶 | TV 📺 | Attached Bathroom 🚿 Price:
+            ₹2499 per night
+          </p>
+        </div>
+      </div>
+
+      <!-- FAMILY ROOM -->
+      <div class="room-container">
+        <div class="room-image">
+          <img src="family.jpg" alt="Family Room" />
+        </div>
+
+        <div class="room-text">
+          <h2>Family Room</h2>
+          <p>
+            Our Family Room is thoughtfully designed to accommodate families and
+            groups, offering ample space and multiple bedding options. It
+            ensures a comfortable and convenient stay for everyone.
+          </p>
+          <br />
+          <p>Occupancy: 3 - 5 Guests</p>
+          <p>Bed Type: Multiple Beds</p>
+          <br />
+          <p>
+            Amenities: AC ❄ | Free WiFi 📶 | TV 📺 | Attached Bathroom 🚿 |
+            Extra Bedding 🛏 Price: ₹3999 per night
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- AMENITIES SECTION -->
+    <section class="content-section" id="amenitiesContent">
+      <h1 class="amenities-title">Our Amenities With Love!</h1>
+
+      <div class="amenities-container">
+        <div class="amenity-card">
+          <img src="wifi.jpg" alt="Free WiFi" />
+          <h3>Free WiFi</h3>
+          
+        </div>
+
+        <div class="amenity-card">
+          <img src="pool.jpg" alt="Swimming Pool" />
+          <h3>Swimming Pool</h3>
+         
+        </div>
+
+        <div class="amenity-card">
+          <img src="Hotel5.jpg" alt="Restaurant" />
+          <h3>Restaurant</h3>
+          
+        </div>
+
+        <div class="amenity-card">
+          <img src="gym.jpg" alt="Fitness Center" />
+          <h3>Fitness Center</h3>
+         
+        </div>
+
+        <div class="amenity-card">
+          <img src="service.jpg" alt="Room Service" />
+          <h3>Room Service</h3>
+          
+        </div>
+
+        <div class="amenity-card">
+          <img src="parking.jpg" alt="Parking" />
+          <h3>Parking</h3>
+         
+        </div>
+      </div>
+    </section>
+
+    <!-- LOGIN FORM -->
+    <section class="login-section" id="loginBox">
+      <form
+        class="login-form"
+        action="https://sheetdb.io/api/v1/667h9z7e97wey"
+        method="POST"
+        onsubmit="loginAlert()"
+      >
+        <h2>Login</h2>
+
+        <input type="email" name="data[email]" placeholder="Email" required />
+
+        <input
+          type="password"
+          name="data[password]"
+          placeholder="Password"
+          required
+        />
+
+        <button type="submit">Login</button>
+
+        <p class="register-link">
+          Don't have an account?
+          <a href="#" onclick="openRegister()">Register</a>
+        </p>
+      </form>
+    </section>
+
+    <!-- REGISTRATION FORM -->
+    <section class="form-section" id="registerBox">
+      <form
+        class="form-box"
+        action="https://sheetdb.io/api/v1/0h57uu1syo8ev"
+        method="POST"
+        onsubmit="registerAlert()"
+      >
+        <h2>Register</h2>
+
+        <input type="text" name="data[name]" placeholder="Full Name" required />
+
+        <input type="email" name="data[email]" placeholder="Email" required />
+
+        <input
+          type="password"
+          name="data[password]"
+          placeholder="Password"
+          required
+        />
+
+        <input
+          type="password"
+          name="data[confirm_password]"
+          placeholder="Confirm Password"
+          required
+        />
+
+        <button type="submit">Create Account</button>
+
+        <p class="switch-link">
+          Already have an account?
+          <a href="#" onclick="openLogin()">Login</a>
+        </p>
+      </form>
+    </section>
+
+    <!-- BOOKING FORM -->
+    <section class="booking-section" id="bookingBox">
+      <form
+        class="booking-form"
+        action="https://sheetdb.io/api/v1/ydk13r45k19wl"
+        method="POST"
+        onsubmit="bookingAlert()"
+      >
+        <h2>Room Booking</h2>
+
+        <input
+          type="text"
+          name="data[first_name]"
+          placeholder="First Name"
+          required
+        />
+
+        <input type="email" name="data[email]" placeholder="Email" required />
+
+        <!-- ROOM TYPE -->
+        <label>Room Type</label>
+        <select name="data[room_type]" required>
+          <option value="">Select Room</option>
+          <option value="Suite Room - ₹4999">Suite Room - ₹4999</option>
+          <option value="King Room - ₹2499">King Room - ₹2499</option>
+          <option value="Family Room - ₹3999">Family Room - ₹3999</option>
+        </select>
+
+        <!-- DATES -->
+        <label>Check In</label>
+        <input type="date" name="data[check_in]" required />
+
+        <label>Check Out</label>
+        <input type="date" name="data[check_out]" required />
+
+        <input
+          type="number"
+          name="data[guests]"
+          placeholder="Guests"
+          required
+        />
+
+        <button type="submit">Book Now</button>
+      </form>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="content-section" id="contactContent">
+      <h1 class="contact-title">Contact Us</h1>
+
+      <div class="contact-container">
+        <div class="contact-card">
+
+          <p><strong>📧 Email:</strong> codewithrasheed@salinger.com</p>
+          <p><strong>📧 Email:</strong> tilakteja999@salinger.com</p>
+          <p><strong>📧 Email:</strong> vinaya@salinger.com</p>
+
+          <p><strong>📞 Phone:</strong> +91 83413-81593</p>
+          <p><strong>📞 Phone:</strong> +91 99090-06091</p>
+
+          <p><strong>🕒 Support:</strong> 24/7 Customer Service</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Javascript  -->
+    <script>
+      const homeContent = document.getElementById("homeContent");
+      const roomsContent = document.getElementById("roomsContent");
+      const loginBox = document.getElementById("loginBox");
+      const registerBox = document.getElementById("registerBox");
+      const bookingBox = document.getElementById("bookingBox");
+      const amenitiesContent = document.getElementById("amenitiesContent");
+      const contactContent = document.getElementById("contactContent");
+
+      function showRooms() {
+        roomsContent.style.display = "block";
+        homeContent.style.display = "none";
+        loginBox.style.display = "none";
+        registerBox.style.display = "none";
+        bookingBox.style.display = "none";
+        amenitiesContent.style.display = "none";
+        contactContent.style.display = "none";
+      }
+      function openBooking() {
+        bookingBox.style.display = "flex";
+        loginBox.style.display = "none";
+        registerBox.style.display = "none";
+        homeContent.style.display = "none";
+        roomsContent.style.display = "none";
+        amenitiesContent.style.display = "none";
+        contactContent.style.display = "none";
+      }
+
+      function showAmenities() {
+        amenitiesContent.style.display = "block";
+        homeContent.style.display = "none";
+        roomsContent.style.display = "none";
+        loginBox.style.display = "none";
+        registerBox.style.display = "none";
+        bookingBox.style.display = "none";
+        contactContent.style.display = "none";
+      }
+
+      function openLogin() {
+        loginBox.style.display = "flex";
+        registerBox.style.display = "none";
+        homeContent.style.display = "none";
+        bookingBox.style.display = "none";
+        roomsContent.style.display = "none";
+        amenitiesContent.style.display = "none";
+        contactContent.style.display = "none";
+      }
+
+      function openRegister() {
+        registerBox.style.display = "flex";
+        loginBox.style.display = "none";
+        homeContent.style.display = "none";
+        bookingBox.style.display = "none";
+        roomsContent.style.display = "none";
+        amenitiesContent.style.display = "none";
+        contactContent.style.display = "none";
+      }
+
+      function showHome() {
+        homeContent.style.display = "flex";
+        loginBox.style.display = "none";
+        registerBox.style.display = "none";
+        bookingBox.style.display = "none";
+        roomsContent.style.display = "none";
+        amenitiesContent.style.display = "none";
+        contactContent.style.display = "none";
+      }
+
+      function showContact() {
+        contactContent.style.display = "block";
+        homeContent.style.display = "none";
+        roomsContent.style.display = "none";
+        amenitiesContent.style.display = "none";
+        loginBox.style.display = "none";
+        registerBox.style.display = "none";
+        bookingBox.style.display = "none";
+      }
+
+      function loginAlert() {
+        alert("✅ Login Successful! Welcome back.");
+        return false;
+      }
+
+      function registerAlert() {
+        alert("✅ Registration Successful! You can now login.");
+        return false;
+      }
+
+      function bookingAlert() {
+        alert("✅ Booking Confirmed! Enjoy your stay.");
+        return false;
+      }
+
+      window.onload = showHome;
+    </script>
+  </body>
+</html>
